@@ -1,21 +1,13 @@
 # Class notes
 
-Short notes for the five evaluation classes. Protocol and venue are not classes.
-
 **English | [中文](README.zh-CN.md)**
 
-| Class | Note |
+Score axes for the three radars. For data and boards, start from interaction / speed / intelligence in the [README](../README.md).
+
+| Radar | Note |
 |:--|:--|
 | Interaction | [interaction.md](interaction.md) |
-| Timing | [timing.md](timing.md) |
-| Content | [content.md](content.md) |
-| Task | [task.md](task.md) |
-| Speech | [speech.md](speech.md) |
+| Speed | [timing.md](timing.md) |
+| Intelligence | content axes in [content.md](content.md) · task axes in [task.md](task.md) |
 
-Not a sixth class — what commercial voice APIs headline, vs what third-party duplex benches actually run:
-
-| Page | Note |
-|:--|:--|
-| Commercial API evals | [commercial.md](commercial.md) |
-
-Keep the English and `*.zh-CN.md` copies in sync when you change a definition.
+Intelligibility is not on these charts: [speech.md](speech.md). Commercial APIs: [commercial.md](commercial.md).

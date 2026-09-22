@@ -26,7 +26,7 @@ A “dataset” is the wrong word for several of these. FDB v2, τ-Voice, OpenAI
 | Internal alphanumeric (phone / VIN, multilingual) | Content / Speech | No public split | same |
 | Cookbook **CRAWL / WALK / RUN** | Timing / Interaction / Task | Their recommended product eval. RUN is a simulated full-duplex caller; docs say it takes inspiration from τ-Voice. Not a released shared set | [Realtime eval guide](https://developers.openai.com/cookbook/examples/audio/voice_agent_evaluation) |
 
-Third parties also run Realtime on [FDB v2](../README.md#3-multi-turn-content), [FDB v3](../README.md#4-task-and-tools), [τ-Voice](../README.md#4-task-and-tools), [Audio MultiChallenge](../README.md#3-multi-turn-content), and the [AA Speech-to-Speech Index](#artificial-analysis-speech-to-speech-index).
+Third parties also run Realtime on [FDB v2](../README.md#3-intelligence-right-words-job-done), [FDB v3](../README.md#3-intelligence-right-words-job-done), [τ-Voice](../README.md#3-intelligence-right-words-job-done), [Audio MultiChallenge](../README.md#3-intelligence-right-words-job-done), and the [AA Speech-to-Speech Index](#artificial-analysis-speech-to-speech-index).
 
 ### Gemini Live / Native Audio (Google)
 
@@ -117,4 +117,4 @@ If you only need one public stack that hits GPT, Gemini, and Grok on **floor + t
 4. OpenAI RUN and τ-Voice are cousins, not the same harness. A cookbook score is not a τ-Voice pass@1.
 5. When a blog says “industry-leading” without a named public protocol, leave it off the coverage map.
 
-See [Adjacent](../README.md#adjacent-spoken-understanding-and-half-duplex-agents) for the half-duplex rows, and the five class notes for what a number is allowed to mean.
+See [Adjacent](../README.md#adjacent-not-on-these-charts) for the half-duplex rows, and the [three radars](../README.md#the-three-radars) for what a number is allowed to mean.

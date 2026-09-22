@@ -26,7 +26,7 @@
 | 内部字母数字串（电话 / VIN，多语） | 内容 / 语音 | 没有公开划分 | 同上 |
 | Cookbook **CRAWL / WALK / RUN** | 时序 / 交互 / 任务 | 他们推荐的产品评测。RUN 是全双工模拟主叫；文档写明借鉴了 τ-Voice。不是放出的共享集 | [Realtime eval guide](https://developers.openai.com/cookbook/examples/audio/voice_agent_evaluation) |
 
-第三方还会拿 Realtime 跑 [FDB v2](../README.zh-CN.md#3-多轮内容)、[FDB v3](../README.zh-CN.md#4-任务与工具)、[τ-Voice](../README.zh-CN.md#4-任务与工具)、[Audio MultiChallenge](../README.zh-CN.md#3-多轮内容)，以及 [AA Speech-to-Speech 指数](#artificial-analysis-speech-to-speech-指数)。
+第三方还会拿 Realtime 跑 [FDB v2](../README.zh-CN.md#3-智力话对不对事办成没)、[FDB v3](../README.zh-CN.md#3-智力话对不对事办成没)、[τ-Voice](../README.zh-CN.md#3-智力话对不对事办成没)、[Audio MultiChallenge](../README.zh-CN.md#3-智力话对不对事办成没)，以及 [AA Speech-to-Speech 指数](#artificial-analysis-speech-to-speech-指数)。
 
 ### Gemini Live / Native Audio（Google）
 
@@ -117,4 +117,4 @@
 4. OpenAI RUN 和 τ-Voice 是近亲，不是同一套 harness。Cookbook 分数不是 τ-Voice 的 pass@1。
 5. 博客写「行业领先」却不给可复跑协议的，不要写进覆盖图。
 
-半双工条目见 [相邻](../README.zh-CN.md#相邻语音理解与半双工-agent)。一个数字允许代表什么，见五个大类说明。
+半双工条目见 [相邻](../README.zh-CN.md#相邻不上这三张图)。一个数字允许代表什么，见 [三张雷达](../README.zh-CN.md#三张雷达)。
