@@ -40,6 +40,7 @@
 | **τ²-bench 278 题** | | | **办成事**（航 / 零 / 电） | τ-bench |
 | **FDB v2 考官任务** | 旁证 | | 指令 / 改口 / 指代 / 安全 | FDB v2 |
 | **FDB v3 不流畅+工具** | 旁证 | 首音 / 调工具时延 | 办成事、不流畅 | FDB v3 |
+| **AICC Bench** | 分方向统计语音重叠 | 首音 | 办成事（检索决策、及时答对） | AICC 固定回放 / 等待回复结束 |
 | **FDB v1 打断 GPT 分** | | | 打断后内容（可选 judge） | FDB v1 可选 |
 | **HumDial 双通道** | 打断、拒识 | 时延 | | HumDial |
 | **TurnBench 会话** | 交接、打断 | | | TurnBench |
@@ -102,6 +103,7 @@
 | **Full-Duplex-Bench-zh** | 2025 | 中文子集 | Data | 同上 |
 | **Easy-Turn testset** | 2025 | 四态：说完 / 没说完 / 附和 / 先等着（800 条） | Code + data | [arXiv](https://arxiv.org/abs/2509.23938)/[Github](https://github.com/ASLP-lab/Easy-Turn) |
 | **SID-Bench wavs** | 2026 | 用户打断；静音/噪声不该打断 | Code + data | [arXiv](https://arxiv.org/abs/2603.24144)/[Github](https://github.com/xkx-hub/SID-bench) |
+| **AICC Bench**（英语） | 2026 | 分别统计用户和助手开口时的语音重叠（旁证） | Code + data（限研究使用） | [arXiv](https://arxiv.org/abs/2612.30293)/[HF](https://huggingface.co/datasets/sungguk/aicc-bench) |
 | **HumDial-FDBench audio** | 2026 | 真人重叠：打断 / **拒识** | Code + data | [HF](https://huggingface.co/datasets/ASLP-lab/HumDial-FDBench) |
 | **TurnBench conversations** | 2026 | 用户通道 EOT / INT | Data | [Viewer](https://turnbench.sesame.com/conversations) |
 | **FD-Bench** | 2025 | 合成抢话和噪声间隙（SIRate / NIRate） | Code + data | [arXiv](https://arxiv.org/abs/2507.19040)/[Github](https://github.com/pengyizhou/FD-Bench) |
@@ -143,6 +145,7 @@ Easy-Turn 的 `wait`、SID 的 FIR，不要直接当成 FDB 用户打断 TOR。T
 | **Game-Time tasks** | 2025 | **节奏**（不是内容指令） | [arXiv](https://arxiv.org/abs/2509.26388)/[HF](https://huggingface.co/datasets/gametime-benchmark/gametime) |
 | **HumDial 时延轨** | 2026 | 挑战赛 Final 的 0.2 | 同 HumDial |
 | **FDB v3 时延** | 2026 | 首音、调工具、完成任务 | [arXiv](https://arxiv.org/abs/2604.04847) |
+| **AICC Bench**（英语） | 2026 | **首音**：从问题结束到助手开始发声 | [arXiv](https://arxiv.org/abs/2612.30293)/[HF](https://huggingface.co/datasets/sungguk/aicc-bench)（限研究使用） |
 | **AA / Coval TTFA** | 2026 | 产品首音，不是论文主行 | [AA](https://artificialanalysis.ai/speech-to-speech) · [Coval](https://benchmarks.coval.ai/models/gemini-live) |
 
 ---
@@ -181,6 +184,7 @@ Easy-Turn 的 `wait`、SID 的 FIR，不要直接当成 FDB 用户打断 TOR。T
 | **τ²-bench 任务** | 2025 | **办成事** 三域 pass@1 | [Github](https://github.com/sierra-research/tau2-bench)/[τ-Voice](https://arxiv.org/abs/2603.13686) |
 | **FDB v2 考官任务** | 2025 | 指令 / 改口 / 指代 / 安全 | [arXiv](https://arxiv.org/abs/2510.07838)/[ACL](https://aclanthology.org/2026.acl-short.4) |
 | **FDB v3 不流畅+工具** | 2026 | 办成事、不流畅；顺带首音 | [arXiv](https://arxiv.org/abs/2604.04847)/[Demo](https://daniellin94144.github.io/FDB-v3-demo) |
+| **AICC Bench**（英语） | 2026 | **办成事**：结合已有证据判断是否需要检索的 F1，以及 5 秒、10 秒和用户再次开口时的口头回答正确率 | [arXiv](https://arxiv.org/abs/2612.30293)/[HF](https://huggingface.co/datasets/sungguk/aicc-bench)（限研究使用） |
 | **Audio MultiChallenge** | 2025 | 指令 / 改口 / 指代（452 段后再打 **一条** 回复，不是抢话） | [arXiv](https://arxiv.org/abs/2512.14865)/[HF](https://huggingface.co/datasets/ScaleAI/audiomc) |
 | **MTR-DuplexBench** | 2025 | 指令、安全（切轮后逐轮；无公开数据） | [arXiv](https://arxiv.org/abs/2511.10262) |
 | **ComplexFuncBench Audio** | 2025 | 办成事（Gemini 闭源音频版） | 公开仓库是[文本](https://github.com/zai-org/ComplexFuncBench) |

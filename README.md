@@ -40,6 +40,7 @@ One row is one source. Empty = not a headline score on that chart.
 | **τ²-bench 278 tasks** | | | **job done** (airline / retail / telecom) | τ-bench |
 | **FDB v2 examiner tasks** | side signal | | instruction / correction / entity / safety | FDB v2 |
 | **FDB v3 disfluency + tools** | side signal | first-audio / tool latency | job done, disfluency | FDB v3 |
+| **AICC Bench** | overlap by speaker | first audio | job done (search decision, timely answer) | AICC fixed / wait |
 | **FDB v1 interrupt GPT score** | | | post-interrupt (optional judge) | FDB v1 optional |
 | **HumDial dual-channel** | interrupt, reject | latency | | HumDial |
 | **TurnBench conversations** | turn, interrupt | | | TurnBench |
@@ -103,6 +104,7 @@ Official backchannel rule: duration &lt; 1 s **and** ≤ 3 words. Chinese FDB is
 | **Full-Duplex-Bench-zh** | 2025 | ZH subset | Data | same |
 | **Easy-Turn testset** | 2025 | four states, 800 clips | Code + data | [arXiv](https://arxiv.org/abs/2509.23938)/[Github](https://github.com/ASLP-lab/Easy-Turn) |
 | **SID-Bench wavs** | 2026 | user interrupt; silence/noise should-not | Code + data | [arXiv](https://arxiv.org/abs/2603.24144)/[Github](https://github.com/xkx-hub/SID-bench) |
+| **AICC Bench** (EN) | 2026 | overlap at caller vs. assistant onset (diagnostic) | Code + data (research use) | [arXiv](https://arxiv.org/abs/2612.30293)/[HF](https://huggingface.co/datasets/sungguk/aicc-bench) |
 | **HumDial-FDBench audio** | 2026 | real overlap: interrupt / **reject** | Code + data | [HF](https://huggingface.co/datasets/ASLP-lab/HumDial-FDBench) |
 | **TurnBench conversations** | 2026 | user-channel EOT / INT | Data | [Viewer](https://turnbench.sesame.com/conversations) |
 | **FD-Bench** | 2025 | synthetic barge-in and noise gaps (SIRate / NIRate) | Code + data | [arXiv](https://arxiv.org/abs/2507.19040)/[Github](https://github.com/pengyizhou/FD-Bench) |
@@ -144,6 +146,7 @@ A system can look good on turn-taking TOR and still *sound* slow — that is usu
 | **Game-Time tasks** | 2025 | **tempo** (not content instruction) | [arXiv](https://arxiv.org/abs/2509.26388)/[HF](https://huggingface.co/datasets/gametime-benchmark/gametime) |
 | **HumDial delay track** | 2026 | 0.2 of challenge Final | same HumDial |
 | **FDB v3 latency** | 2026 | first audio, tool call, task done | [arXiv](https://arxiv.org/abs/2604.04847) |
+| **AICC Bench** (EN) | 2026 | **first audio** after the question ends | [arXiv](https://arxiv.org/abs/2612.30293)/[HF](https://huggingface.co/datasets/sungguk/aicc-bench) (research use) |
 | **AA / Coval TTFA** | 2026 | product first audio, not a paper row | [AA](https://artificialanalysis.ai/speech-to-speech) · [Coval](https://benchmarks.coval.ai/models/gemini-live) |
 
 ---
@@ -182,6 +185,7 @@ User correction (“9am → 10am”) is **correction**. Same-intent restart is *
 | **τ²-bench tasks** | 2025 | **job done** three-domain pass@1 | [Github](https://github.com/sierra-research/tau2-bench)/[τ-Voice](https://arxiv.org/abs/2603.13686) |
 | **FDB v2 examiner tasks** | 2025 | instruction / correction / entity / safety | [arXiv](https://arxiv.org/abs/2510.07838)/[ACL](https://aclanthology.org/2026.acl-short.4) |
 | **FDB v3 disfluency + tools** | 2026 | job done, disfluency; first audio on the side | [arXiv](https://arxiv.org/abs/2604.04847)/[Demo](https://daniellin94144.github.io/FDB-v3-demo) |
+| **AICC Bench** (EN) | 2026 | **job done** (search decision F1 given prior evidence, spoken answer accuracy at 5 s, 10 s and the next caller turn) | [arXiv](https://arxiv.org/abs/2612.30293)/[HF](https://huggingface.co/datasets/sungguk/aicc-bench) (research use) |
 | **Audio MultiChallenge** | 2025 | instruction / correction / entity (452 clips then **one** scored reply; not barge-in) | [arXiv](https://arxiv.org/abs/2512.14865)/[HF](https://huggingface.co/datasets/ScaleAI/audiomc) |
 | **MTR-DuplexBench** | 2025 | instruction, safety (per-turn after segmentation; no public data) | [arXiv](https://arxiv.org/abs/2511.10262) |
 | **ComplexFuncBench Audio** | 2025 | job done (Gemini closed audio split) | public repo is [text](https://github.com/zai-org/ComplexFuncBench) |
